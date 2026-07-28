@@ -1,4 +1,4 @@
--- Bryan Barbearia — multi-barbearia (multi-tenant) + vários barbeiros por loja
+-- Agenda Barber — multi-barbearia (multi-tenant) + vários barbeiros por loja
 -- Migration 0004. Transforma o sistema de "uma barbearia / um barbeiro" em
 -- "várias barbearias, cada uma com vários barbeiros", preservando os dados
 -- atuais (que viram a PRIMEIRA barbearia).

@@ -1,4 +1,4 @@
--- Bryan Barbearia — lembrete de WhatsApp (~2h antes do horário)
+-- Agenda Barber — lembrete de WhatsApp (~2h antes do horário)
 -- Aplicar no SQL Editor do Supabase.
 --
 -- null = lembrete ainda não enviado. O job do backend preenche ao enviar —

@@ -1,4 +1,4 @@
-# CLAUDE.md — Bryan Barbearia (app de agendamento)
+# CLAUDE.md — Agenda Barber (app de agendamento)
 
 > Este arquivo é lido automaticamente pelo Claude Code a cada sessão. Mantenha-o
 > atualizado conforme as decisões forem tomadas.
@@ -298,7 +298,7 @@ sem elementos tipo navalha/listras retrô).
 
 ## Decisões já confirmadas
 
-- Nome do app: **Bryan Barbearia**.
+- Nome do app: **Agenda Barber** (SaaS de agendamento para barbearias, multi-tenant).
 - Conta é **obrigatória** para o cliente agendar (sem agendamento anônimo).
 - Planilha é atualizada **automaticamente** a cada agendamento (não é exportação
   manual). Formato: dias nas colunas, horários nas linhas, célula = **apenas o

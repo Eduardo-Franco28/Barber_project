@@ -1,4 +1,4 @@
-# Bryan Barbearia — API
+# Agenda Barber — API
 
 API REST do app de agendamento (Node.js + Express).
 

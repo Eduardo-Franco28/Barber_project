@@ -1,6 +1,6 @@
 const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3000';
 
-const FILENAME = 'agenda-bryan-barbearia.xlsx';
+const FILENAME = 'agenda-barber.xlsx';
 
 function fetchSpreadsheet() {
   return fetch(`${API_URL}/spreadsheet`, { credentials: 'include' });

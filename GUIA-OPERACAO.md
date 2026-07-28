@@ -1,4 +1,4 @@
-# Guia de operação — Bryan Barbearia
+# Guia de operação — Agenda Barber
 
 Como cadastrar uma **nova barbearia**, adicionar um **novo barbeiro** e como
 fazer isso valer **em produção** (no site que está no ar).

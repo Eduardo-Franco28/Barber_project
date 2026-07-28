@@ -9,7 +9,7 @@ export function Landing() {
         <ThemeToggle />
       </div>
       <div className="auth__box" style={{ textAlign: 'center' }}>
-        <div className="brand__name">BRYAN</div>
+        <div className="brand__name">Agenda Barber</div>
         <div className="brand__sub">Agendamento para barbearias</div>
         <p className="auth__hint">Acesse pelo link da sua barbearia.</p>
       </div>

@@ -1,4 +1,4 @@
--- Bryan Barbearia — RLS: trava a API pública do Supabase
+-- Agenda Barber — RLS: trava a API pública do Supabase
 -- Alvo: Postgres 15+ (Supabase). Aplicar no SQL Editor (ver db/README.md).
 --
 -- Arquitetura: o front NUNCA fala com o Supabase — todo acesso passa pelo

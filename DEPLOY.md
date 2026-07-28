@@ -1,4 +1,4 @@
-# Deploy — Bryan Barbearia (Vercel + Render)
+# Deploy — Agenda Barber (Vercel + Render)
 
 Arquitetura hospedada:
 
@@ -46,7 +46,7 @@ Arquitetura hospedada:
    ¹ Gere com: `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"`
 
    > **Não** defina `PORT` — o Render injeta a dele e o app já a usa.
-4. Deploy. A URL fica algo como `https://bryan-barbearia.onrender.com`.
+4. Deploy. A URL fica algo como `https://agenda-barber.onrender.com`.
    Teste: abra `…/health` → deve responder `{"status":"ok","database":"ok"}`.
 5. Crie a conta do barbeiro uma vez: no Render, **Shell** (aba do serviço) e rode
    `node scripts/seed-barber.js "Nome" email senha telefone`.
@@ -64,16 +64,16 @@ Arquitetura hospedada:
 
    | Chave | Valor |
    |---|---|
-   | `VITE_API_URL` | a URL do Render (ex.: `https://bryan-barbearia.onrender.com`) |
+   | `VITE_API_URL` | a URL do Render (ex.: `https://agenda-barber.onrender.com`) |
 
-4. Deploy. A URL fica algo como `https://bryan.vercel.app`.
+4. Deploy. A URL fica algo como `https://agenda-barber.vercel.app`.
 
 ---
 
 ## 3. Ligar os dois
 
 1. Volte ao Render → `CORS_ORIGIN` = a URL exata do Vercel (ex.:
-   `https://bryan.vercel.app`, sem barra no fim) → **Save** (redeploya).
+   `https://agenda-barber.vercel.app`, sem barra no fim) → **Save** (redeploya).
 2. Abra o site do Vercel, faça login. Se entrar e a sessão persistir, está pronto.
 
 ---

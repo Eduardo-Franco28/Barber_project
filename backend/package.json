@@ -1,8 +1,8 @@
 {
-  "name": "bryan-barbearia-api",
+  "name": "agenda-barber-api",
   "version": "0.1.0",
   "private": true,
-  "description": "API REST do app de agendamento Bryan Barbearia",
+  "description": "API REST do SaaS de agendamento para barbearias (Agenda Barber)",
   "type": "module",
   "engines": {
     "node": ">=20"

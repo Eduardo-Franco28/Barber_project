@@ -1,4 +1,4 @@
--- Bryan Barbearia — schema inicial
+-- Agenda Barber — schema inicial
 -- Alvo: Postgres 15+ (Supabase). Aplicação: SQL Editor do Supabase (ver db/README.md).
 -- MVP tem um único barbeiro, mas todas as tabelas de agenda carregam barber_id
 -- desde já para suportar múltiplos barbeiros no futuro sem reescrita

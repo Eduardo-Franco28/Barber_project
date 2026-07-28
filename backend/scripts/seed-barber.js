@@ -1,6 +1,6 @@
 // Cria a conta do barbeiro (dono) — o cadastro público só cria clientes.
 // Uso:  node scripts/seed-barber.js "Nome" email senha telefone
-// Ex.:  node scripts/seed-barber.js "Bryan" bryan@exemplo.com "SenhaForte123" "11999998888"
+// Ex.:  node scripts/seed-barber.js "Fulano" fulano@exemplo.com "SenhaForte123" "11999998888"
 // Também cria a configuração (intervalo padrão 50min) e um horário de
 // funcionamento inicial (seg–sáb 09:00–19:00, domingo fechado) — tudo
 // editável depois pelo app.

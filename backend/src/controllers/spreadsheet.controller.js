@@ -13,6 +13,6 @@ export async function download(req, res) {
   }
 
   res.setHeader('Content-Type', XLSX_MIME);
-  res.setHeader('Content-Disposition', 'attachment; filename="agenda-bryan-barbearia.xlsx"');
+  res.setHeader('Content-Disposition', 'attachment; filename="agenda-barber.xlsx"');
   res.send(Buffer.from(buffer));
 }
